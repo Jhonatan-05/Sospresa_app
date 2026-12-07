@@ -1,14 +1,14 @@
 import 'package:go_router/go_router.dart';
 
 import '../screens/coupons_screen.dart';
-import '../screens/gallery_screen.dart';
 import '../screens/home_screen.dart';
-import '../screens/lock_screen.dart';
 import '../screens/letter_screen.dart';
-import '../screens/more_screen.dart';
+import '../screens/lock_screen.dart';
+import '../screens/memories_screen.dart';
 import '../screens/music_screen.dart';
 import '../screens/quiz_screen.dart';
 import '../screens/result_screen.dart';
+import '../screens/surprises_screen.dart';
 import '../screens/timeline_screen.dart';
 import '../screens/welcome_screen.dart';
 import '../widgets/main_shell.dart';
@@ -29,10 +29,9 @@ final router = GoRouter(
           MainShell(location: state.uri.path, child: child),
       routes: [
         GoRoute(path: '/home', builder: (_, __) => const HomeScreen()),
-        GoRoute(path: '/gallery', builder: (_, __) => const GalleryScreen()),
+        GoRoute(path: '/memories', builder: (_, __) => const MemoriesScreen()),
         GoRoute(path: '/letter', builder: (_, __) => const LetterScreen()),
-        GoRoute(path: '/quiz', builder: (_, __) => const QuizIntroScreen()),
-        GoRoute(path: '/more', builder: (_, __) => const MoreScreen()),
+        GoRoute(path: '/surprises', builder: (_, __) => const SurprisesScreen()),
       ],
     ),
     GoRoute(path: '/music', builder: (_, __) => const MusicScreen()),

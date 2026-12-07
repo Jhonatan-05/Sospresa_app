@@ -34,7 +34,7 @@ class Track {
 }
 
 /// Todo el contenido viene de assets/content.json (lo prepara el creador).
-/// En el teléfono solo se guardan los cupones que ella canjeó (id -> fecha elegida).
+/// En el teléfono solo se guardan los cupones canjeados y el progreso del quiz.
 class AppStore extends ChangeNotifier {
   late SharedPreferences _p;
 
@@ -58,6 +58,8 @@ class AppStore extends ChangeNotifier {
   String accessCode = '';
   String accessHint = '';
   bool unlocked = false;
+  int bestQuizScore = -1;
+  int bestQuizTotal = 0;
 
   Future<void> load() async {
     _p = await SharedPreferences.getInstance();
@@ -105,6 +107,8 @@ class AppStore extends ChangeNotifier {
     accessCode = ((j['accessCode'] as String?) ?? '').trim();
     accessHint = (j['accessHint'] as String?) ?? '';
     unlocked = _p.getBool('unlocked') ?? false;
+    bestQuizScore = _p.getInt('bestQuizScore') ?? -1;
+    bestQuizTotal = _p.getInt('bestQuizTotal') ?? 0;
 
     final r = _p.getString('redeemed_v2');
     redeemed = r == null ? {} : Map<String, String>.from(jsonDecode(r) as Map);
@@ -116,12 +120,30 @@ class AppStore extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> unredeem(String id) async {
+    redeemed.remove(id);
+    await _p.setString('redeemed_v2', jsonEncode(redeemed));
+    notifyListeners();
+  }
+
   Future<void> unlock() async {
     unlocked = true;
     await _p.setBool('unlocked', true);
   }
 
+  Future<void> saveBestQuiz(int score, int total) async {
+    if (bestQuizScore < 0 || score > bestQuizScore || (score == bestQuizScore && total != bestQuizTotal)) {
+      bestQuizScore = score;
+      bestQuizTotal = total;
+      await _p.setInt('bestQuizScore', score);
+      await _p.setInt('bestQuizTotal', total);
+      notifyListeners();
+    }
+  }
+
   int get daysTogether => DateTime.now().difference(startDate).inDays;
+  int get redeemedCount => redeemed.length;
+  bool get hasBestQuiz => bestQuizScore >= 0 && bestQuizTotal > 0;
 }
 
 final store = AppStore();

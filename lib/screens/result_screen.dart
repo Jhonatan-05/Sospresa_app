@@ -4,9 +4,19 @@ import 'package:go_router/go_router.dart';
 import '../core/theme.dart';
 import '../widgets/common.dart';
 
-class ResultScreen extends StatelessWidget {
+class ResultScreen extends StatefulWidget {
   const ResultScreen({super.key, required this.score, required this.total});
   final int score, total;
+
+  @override
+  State<ResultScreen> createState() => _ResultScreenState();
+}
+
+class _ResultScreenState extends State<ResultScreen> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 900),
+  )..forward();
 
   static const _confetti = [
     [-.85, -.7, 10.0, AppColors.rose],
@@ -22,81 +32,113 @@ class ResultScreen extends StatelessWidget {
   ];
 
   @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
-    final ratio = total == 0 ? 0.0 : score / total;
+    final ratio = widget.total == 0 ? 0.0 : widget.score / widget.total;
     final title = ratio == 1
         ? '¡Lo sabes todo\nde nosotros!'
         : ratio >= .5
             ? '¡Casi perfecto,\nmi amor!'
             : '¡Hay que seguir\nconociéndonos!';
+    final subtitle = ratio == 1
+        ? 'Me encanta que me conozcas así.'
+        : ratio >= .5
+            ? 'Te falta poquito para el pleno.'
+            : 'Tendré que contarte más secretos.';
     final stars = (ratio * 5).round();
     return Scaffold(
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-              colors: [AppColors.bg, AppColors.blush]),
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [AppColors.bg, AppColors.blush],
+          ),
         ),
         child: Stack(children: [
           for (final c in _confetti)
             Align(
               alignment: Alignment(c[0] as double, c[1] as double),
-              child: Container(
-                width: c[2] as double,
-                height: c[2] as double,
-                decoration: BoxDecoration(color: c[3] as Color, shape: BoxShape.circle),
+              child: FadeTransition(
+                opacity: CurvedAnimation(parent: _c, curve: Curves.easeOut),
+                child: Container(
+                  width: c[2] as double,
+                  height: c[2] as double,
+                  decoration: BoxDecoration(color: c[3] as Color, shape: BoxShape.circle),
+                ),
               ),
             ),
           SafeArea(
-            child: Padding(
+            child: SingleChildScrollView(
               padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
-              child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-                Container(
-                  width: 150,
-                  height: 150,
-                  decoration: const BoxDecoration(
-                    shape: BoxShape.circle,
-                    boxShadow: softShadow,
-                    gradient: LinearGradient(
+              child: Column(children: [
+                const SizedBox(height: 12),
+                ScaleTransition(
+                  scale: CurvedAnimation(parent: _c, curve: Curves.elasticOut),
+                  child: Container(
+                    width: 150,
+                    height: 150,
+                    decoration: const BoxDecoration(
+                      shape: BoxShape.circle,
+                      boxShadow: heroShadow,
+                      gradient: LinearGradient(
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
-                        colors: [Color(0xFFF58BA8), Color(0xFFC44569)]),
+                        colors: [Color(0xFFF58BA8), Color(0xFF9E3252)],
+                      ),
+                    ),
+                    child: const Icon(Icons.favorite_rounded, size: 74, color: Colors.white),
                   ),
-                  child: const Icon(Icons.favorite, size: 72, color: Colors.white),
                 ),
-                const SizedBox(height: 20),
+                const SizedBox(height: 22),
                 Text(title,
                     textAlign: TextAlign.center,
-                    style: AppText.title(34, color: AppColors.deep, w: FontWeight.w700)
-                        .copyWith(height: 1.25)),
-                const SizedBox(height: 10),
-                Text('Respondiste $score de $total preguntas correctamente',
+                    style: AppText.title(36, color: AppColors.deep, w: FontWeight.w700)
+                        .copyWith(height: 1.18)),
+                const SizedBox(height: 8),
+                Text(subtitle,
                     textAlign: TextAlign.center,
                     style: AppText.body(14, color: AppColors.mute)),
+                const SizedBox(height: 10),
+                Text('Respondiste ${widget.score} de ${widget.total} correctas',
+                    textAlign: TextAlign.center,
+                    style: AppText.body(13, color: AppColors.deep, w: FontWeight.w600)),
                 const SizedBox(height: 14),
                 Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                   for (var i = 0; i < 5; i++)
-                    Icon(i < stars ? Icons.star : Icons.star_border,
-                        size: 32, color: AppColors.gold),
+                    TweenAnimationBuilder<double>(
+                      tween: Tween(begin: 0, end: 1),
+                      duration: Duration(milliseconds: 250 + i * 90),
+                      curve: Curves.easeOutBack,
+                      builder: (_, v, __) => Transform.scale(
+                        scale: v,
+                        child: Icon(i < stars ? Icons.star_rounded : Icons.star_border_rounded,
+                            size: 34, color: AppColors.gold),
+                      ),
+                    ),
                 ]),
-                const SizedBox(height: 22),
+                const SizedBox(height: 24),
                 InkWell(
-                  borderRadius: BorderRadius.circular(22),
+                  borderRadius: BorderRadius.circular(24),
                   onTap: () => context.go('/letter'),
                   child: Container(
                     padding: const EdgeInsets.all(16),
-                    decoration: cardDeco(),
+                    decoration: cardDeco(24),
                     child: Row(children: [
                       Container(
-                        width: 52,
-                        height: 52,
+                        width: 56,
+                        height: 56,
                         decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(16),
-                          gradient: const LinearGradient(
-                              colors: [Color(0xFFF58BA8), AppColors.rose]),
+                          borderRadius: BorderRadius.circular(18),
+                          gradient: romanticGradient(),
                         ),
-                        child: const Icon(Icons.card_giftcard, color: Colors.white, size: 26),
+                        child: const Icon(Icons.card_giftcard_rounded,
+                            color: Colors.white, size: 28),
                       ),
                       const SizedBox(width: 14),
                       Expanded(
@@ -107,20 +149,24 @@ class ResultScreen extends StatelessWidget {
                               style: AppText.body(13, color: AppColors.mute)),
                         ]),
                       ),
+                      const Icon(Icons.chevron_right_rounded, color: AppColors.mute),
                     ]),
                   ),
                 ),
-                const SizedBox(height: 18),
+                const SizedBox(height: 16),
                 SizedBox(
                   width: double.infinity,
                   child: PrimaryButton('Ver mi carta',
-                      icon: Icons.mail, height: 56, onPressed: () => context.go('/letter')),
+                      icon: Icons.mail_rounded, height: 56,
+                      onPressed: () => context.go('/letter')),
                 ),
+                const SizedBox(height: 8),
                 TextButton(
                   onPressed: () => context.pushReplacement('/quiz/play'),
                   child: Text('Jugar otra vez',
                       style: AppText.body(14, color: AppColors.rose, w: FontWeight.w600)),
                 ),
+                const SizedBox(height: 14),
               ]),
             ),
           ),

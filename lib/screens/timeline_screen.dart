@@ -7,40 +7,36 @@ import '../widgets/common.dart';
 class TimelineScreen extends StatelessWidget {
   const TimelineScreen({super.key});
 
-  static const _palette = [
-    [Color(0xFFFFC2D1), Color(0xFFE8577D)],
-    [Color(0xFFFFD6A5), Color(0xFFF28C6F)],
-    [Color(0xFFA8DADC), Color(0xFF4F9DA6)],
-    [Color(0xFFC9B6F2), Color(0xFF8E6BD1)],
-  ];
-
   @override
   Widget build(BuildContext context) {
     final items = store.timeline;
     return Scaffold(
       body: SafeArea(
         child: Column(children: [
-          const AppBarX(title: 'Nuestra historia'),
+          const AppBarX(title: 'Nuestra historia', subtitle: 'Los momentos que nos trajeron aquí'),
           Expanded(
             child: items.isEmpty
-                ? Center(
-                    child: Text('Pronto contaremos nuestra historia 💗',
-                        style: AppText.body(14, color: AppColors.mute)))
+                ? const EmptyState(
+                    icon: Icons.auto_stories_outlined,
+                    title: 'Pronto contaremos nuestra historia',
+                    subtitle: 'Cada momento merece su lugar.',
+                  )
                 : ListView.builder(
                     padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
                     itemCount: items.length,
                     itemBuilder: (context, i) {
                       final m = items[i];
                       final last = i == items.length - 1;
+                      final extra = m.photo == null ? 0.0 : 112.0;
                       return IntrinsicHeight(
                         child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                           SizedBox(
                             width: 18,
                             child: Column(children: [
                               Container(
-                                width: 16,
-                                height: 16,
-                                margin: const EdgeInsets.only(top: 22),
+                                width: 18,
+                                height: 18,
+                                margin: const EdgeInsets.only(top: 28),
                                 decoration: BoxDecoration(
                                   color: AppColors.rose,
                                   shape: BoxShape.circle,
@@ -62,35 +58,49 @@ class TimelineScreen extends StatelessWidget {
                           const SizedBox(width: 12),
                           Expanded(
                             child: Padding(
-                              padding: const EdgeInsets.only(bottom: 14),
+                              padding: const EdgeInsets.only(bottom: 16),
                               child: Container(
-                                padding: const EdgeInsets.all(14),
-                                decoration: cardDeco(20),
-                                child: Row(children: [
-                                  Expanded(
-                                    child: Column(
+                                decoration: cardDeco(24),
+                                child: ClipRRect(
+                                  borderRadius: BorderRadius.circular(24),
+                                  child: Column(children: [
+                                    if (m.photo != null)
+                                      PhotoBox(
+                                        height: extra,
+                                        path: m.photo,
+                                        radius: BorderRadius.zero,
+                                        colors: photoPalette(i),
+                                      ),
+                                    Padding(
+                                      padding: const EdgeInsets.all(14),
+                                      child: Column(
                                         crossAxisAlignment: CrossAxisAlignment.start,
                                         children: [
-                                          Text(m.date,
-                                              style: AppText.body(11,
-                                                      color: AppColors.rose,
-                                                      w: FontWeight.w600)
-                                                  .copyWith(letterSpacing: 0.6)),
-                                          const SizedBox(height: 2),
-                                          Text(m.title, style: AppText.title(17)),
-                                          const SizedBox(height: 2),
+                                          Row(children: [
+                                            Container(
+                                              padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
+                                              decoration: BoxDecoration(
+                                                color: AppColors.blush,
+                                                borderRadius: BorderRadius.circular(999),
+                                              ),
+                                              child: Text(m.date,
+                                                  style: AppText.body(9,
+                                                          color: AppColors.rose,
+                                                          w: FontWeight.w700)
+                                                      .copyWith(letterSpacing: .7)),
+                                            ),
+                                          ]),
+                                          const SizedBox(height: 6),
+                                          Text(m.title, style: AppText.title(19)),
+                                          const SizedBox(height: 3),
                                           Text(m.desc,
-                                              style: AppText.body(12, color: AppColors.mute)),
-                                        ]),
-                                  ),
-                                  const SizedBox(width: 12),
-                                  PhotoBox(
-                                      width: 72,
-                                      height: 72,
-                                      radius: BorderRadius.circular(16),
-                                      path: m.photo,
-                                      colors: _palette[i % _palette.length]),
-                                ]),
+                                              style: AppText.body(12,
+                                                  color: AppColors.mute, height: 1.45)),
+                                        ],
+                                      ),
+                                    ),
+                                  ]),
+                                ),
                               ),
                             ),
                           ),

@@ -8,407 +8,88 @@
     "to": "Mi reina",
     "font": 0,
     "color": 1,
-    "body": "Hoy quiero recordarte lo especial que eres para mí. Desde el día que llegaste a mi vida, todo ha cambiado para mejor. Me has hecho mejor persona y cada momento contigo es un minuto mas de vida que me das. Quise hacer este detalle, para que sea algo diferente, principalmente queria que fuera una aplicación, pero tu iphone tiene muchas restricciones, entonces tocó asi, lo que se quiere es la intención, espero que te encante, eres la persona mas importante en mi vida, quiero que siempre seas tú, y quiero que todo se nos de para que sea muchos años mas a tu lado y nada quiero recordarte lo importante que eres para mi, y aunque estemos lejos, siempre te pienso a cada rato. Espero que este sea un dia muy especial, !FELIZ CUMPLEAÑOS PRECIOSA, TE AMO¡ "
+    "body": "Hoy quiero recordarte lo especial que eres para mí. Desde el día que llegaste a mi vida, todo ha cambiado para mejor. Me has hecho mejor persona y cada momento contigo es un minuto más de vida que me das.\n\nQuise hacer este detalle para que fuera algo diferente. Principalmente quería que fuera una aplicación, pero tu iPhone tiene muchas restricciones, entonces tocó así. Lo que importa es la intención.\n\nEspero que te encante. Eres la persona más importante en mi vida, quiero que siempre seas tú, y quiero que todo se nos dé para que sean muchos años más a tu lado.\n\nAunque estemos lejos, siempre te pienso a cada rato. Espero que este sea un día muy especial.\n\n¡Feliz cumpleaños, preciosa! Te amo."
   },
   "photos": [
-    {
-      "file": "assets/photos/foto1.jpg",
-      "caption": "Preciosa"
-    },
-    {
-      "file": "assets/photos/MATRIMONIO DE MI HERMANA.jpg",
-      "caption": "Matrimonio de mi hermana"
-    },
-    {
-      "file": "assets/photos/CUMPLEAÑOS #17.jpg",
-      "caption": "Cumpleaños #17"
-    },
-    {
-      "file": "assets/photos/CUMPLEAÑOS #18.jpg",
-      "caption": "Cumpleaños #18"
-    },
-    {
-      "file": "assets/photos/CUMPLEAÑOS #19.jpg",
-      "caption": "Cumpleaños #19"
-    },
-    {
-      "file": "assets/photos/CENA JUNTOS.jpg",
-      "caption": "Cena juntos"
-    },
-    {
-      "file": "assets/photos/BEBE.jpg",
-      "caption": "Bebé tuyo"
-    },
-    {
-      "file": "assets/photos/BELLEZAS.jpg",
-      "caption": "Bellezas esas"
-    },
-    {
-      "file": "assets/photos/BESO.jpg",
-      "caption": "Beso"
-    },
-    {
-      "file": "assets/photos/CABALLO.jpg",
-      "caption": "Caballo"
-    },
-    {
-      "file": "assets/photos/CEREMONIA DE GRADO.jpg",
-      "caption": "Ceremonia de grado"
-    },
-    {
-      "file": "assets/photos/CINE.jpg",
-      "caption": "Cine"
-    },
-    {
-      "file": "assets/photos/CITA CON TU HERMANA.jpg",
-      "caption": "Cita con tu hermana"
-    },
-    {
-      "file": "assets/photos/ESTADIO.jpg",
-      "caption": "Estadio"
-    },
-    {
-      "file": "assets/photos/FIESTA DE GRADO.jpg",
-      "caption": "Fiesta de grado"
-    },
-    {
-      "file": "assets/photos/MATRIMONIO DE MI TIO.jpg",
-      "caption": "Matrimonio de mi tío"
-    },
-    {
-      "file": "assets/photos/MINI.jpg",
-      "caption": "Mini tú"
-    },
-    {
-      "file": "assets/photos/MUFASA.jpg",
-      "caption": "Mufasa"
-    },
-    {
-      "file": "assets/photos/MUNDIAL.jpg",
-      "caption": "Mundial"
-    },
-    {
-      "file": "assets/photos/ONE DAY.jpg",
-      "caption": "One Day"
-    },
-    {
-      "file": "assets/photos/PEQUEÑA.jpg",
-      "caption": "Pequeña"
-    },
-    {
-      "file": "assets/photos/PISCINA.jpg",
-      "caption": "Piscina"
-    },
-    {
-      "file": "assets/photos/PLAYA CON TU MAE.jpg",
-      "caption": "Playa con tu mae"
-    },
-    {
-      "file": "assets/photos/PLAYA CON TU PAE.jpg",
-      "caption": "Playa con tu pae"
-    },
-    {
-      "file": "assets/photos/PRIMER 31.jpg",
-      "caption": "Primer 31"
-    },
-    {
-      "file": "assets/photos/PRIMERA SALIDA.jpg",
-      "caption": "Primer salida"
-    },
-    {
-      "file": "assets/photos/PRIMERA VISITA COLE.jpg",
-      "caption": "Primer visita al cole"
-    },
-    {
-      "file": "assets/photos/PRUEBAS ICFES.jpg",
-      "caption": "Pruebas ICFES"
-    },
-    {
-      "file": "assets/photos/REBEBE.jpg",
-      "caption": "Rebebé"
-    },
-    {
-      "file": "assets/photos/SALIDA CON LEODYS.jpg",
-      "caption": "Salida con Leodys"
-    },
-    {
-      "file": "assets/photos/SALIDA CON TU FAMILIA.jpg",
-      "caption": "Salida con tu familia"
-    },
-    {
-      "file": "assets/photos/SAN ANDRES.jpg",
-      "caption": "San Andres"
-    },
-    {
-      "file": "assets/photos/SEGUNDO 31.jpg",
-      "caption": "Segundo 31"
-    },
-    {
-      "file": "assets/photos/TERCER 31.jpg",
-      "caption": "Tercer 31"
-    },
-    {
-      "file": "assets/photos/ULTIMA SALIDA.jpg",
-      "caption": "Última salida"
-    }
+    { "file": "assets/photos/foto1.jpg", "caption": "Preciosa" },
+    { "file": "assets/photos/MATRIMONIO DE MI HERMANA.jpg", "caption": "Matrimonio de mi hermana" },
+    { "file": "assets/photos/CUMPLEAÑOS #17.jpg", "caption": "Cumpleaños #17" },
+    { "file": "assets/photos/CUMPLEAÑOS #18.jpg", "caption": "Cumpleaños #18" },
+    { "file": "assets/photos/CUMPLEAÑOS #19.jpg", "caption": "Cumpleaños #19" },
+    { "file": "assets/photos/CENA JUNTOS.jpg", "caption": "Cena juntos" },
+    { "file": "assets/photos/BEBE.jpg", "caption": "Bebé tuyo" },
+    { "file": "assets/photos/BELLEZAS.jpg", "caption": "Bellezas esas" },
+    { "file": "assets/photos/BESO.jpg", "caption": "Beso" },
+    { "file": "assets/photos/CABALLO.jpg", "caption": "Caballo" },
+    { "file": "assets/photos/CEREMONIA DE GRADO.jpg", "caption": "Ceremonia de grado" },
+    { "file": "assets/photos/CINE.jpg", "caption": "Cine" },
+    { "file": "assets/photos/CITA CON TU HERMANA.jpg", "caption": "Cita con tu hermana" },
+    { "file": "assets/photos/ESTADIO.jpg", "caption": "Estadio" },
+    { "file": "assets/photos/FIESTA DE GRADO.jpg", "caption": "Fiesta de grado" },
+    { "file": "assets/photos/MATRIMONIO DE MI TIO.jpg", "caption": "Matrimonio de mi tío" },
+    { "file": "assets/photos/MINI.jpg", "caption": "Mini tú" },
+    { "file": "assets/photos/MUFASA.jpg", "caption": "Mufasa" },
+    { "file": "assets/photos/MUNDIAL.jpg", "caption": "Mundial" },
+    { "file": "assets/photos/ONE DAY.jpg", "caption": "One day" },
+    { "file": "assets/photos/PEQUEÑA.jpg", "caption": "Pequeña" },
+    { "file": "assets/photos/PISCINA.jpg", "caption": "Piscina" },
+    { "file": "assets/photos/PLAYA CON TU MAE.jpg", "caption": "Playa con tu mami" },
+    { "file": "assets/photos/PLAYA CON TU PAE.jpg", "caption": "Playa con tu papi" },
+    { "file": "assets/photos/PRIMER 31.jpg", "caption": "Primer 31" },
+    { "file": "assets/photos/PRIMERA SALIDA.jpg", "caption": "Primera salida" },
+    { "file": "assets/photos/PRIMERA VISITA COLE.jpg", "caption": "Primera visita al cole" },
+    { "file": "assets/photos/PRUEBAS ICFES.jpg", "caption": "Pruebas ICFES" },
+    { "file": "assets/photos/REBEBE.jpg", "caption": "Rebebé" },
+    { "file": "assets/photos/SALIDA CON LEODYS.jpg", "caption": "Salida con Leodys" },
+    { "file": "assets/photos/SALIDA CON TU FAMILIA.jpg", "caption": "Salida con tu familia" },
+    { "file": "assets/photos/SAN ANDRES.jpg", "caption": "San Andrés" },
+    { "file": "assets/photos/SEGUNDO 31.jpg", "caption": "Segundo 31" },
+    { "file": "assets/photos/TERCER 31.jpg", "caption": "Tercer 31" },
+    { "file": "assets/photos/ULTIMA SALIDA.jpg", "caption": "Última salida" },
+    { "file": "assets/photos/31 2025.jpg", "caption": "31 juntos" }
   ],
   "questions": [
-    {
-      "text": "¿Con que golocinas de enamoré?",
-      "options": [
-        "Gomitas",
-        "Chocolates",
-        "Galletas",
-        "Chupetas"
-      ],
-      "correct": 0
-    },
-    {
-      "text": "¿Cuál es mi comida favorita?",
-      "options": [
-        "Pizza",
-        "Hamburguesa",
-        "Salchipapa",
-        "Suizo"
-      ],
-      "correct": 2
-    },
-    {
-      "text": "¿Qué día es nuestro aniversario?",
-      "options": [
-        "10 de junio",
-        "20 de mayo",
-        "10 de julio"
-      ],  
-      "correct": 0
-    },
-    {
-      "text": "¿Equipo favorito?",
-      "options": [
-        "Francia",
-        "Portugal",
-        "España",
-        "Alemania"
-      ],
-      "correct": 1
-    },
-    {
-      "text": "¿club favorito?",
-      "options": [
-        "Real Madrid",
-        "Barcelona",
-        "Bayern Munich",
-        "Psg"
-      ],
-      "correct": 0
-    },
-    {
-      "text": "¿En que semestre de mi carrera te conocí?",
-      "options": [
-        "1 semestre",
-        "2 semestre",
-        "3 semestre",
-        "4 semestre"
-      ],
-      "correct": 2
-    },
-    {
-      "text": "¿Pais que me encantaria conocer?",
-      "options": [
-        "Italia",
-        "Francia",
-        "Inglaterra",
-        "Suiza"
-      ],
-      "correct": 3
-    },
-    {
-      "text": "¿Que animal me gusta?",
-      "options": [
-        "Perro",
-        "Gato",
-        "Caballo",
-        "Pez"
-      ],
-      "correct": 0
-    },
-    {
-      "text": "¿Que comida no me gusta?",
-      "options": [
-        "Pollo frito",
-        "Cerdo",
-        "Gallina",
-        "Pescado"
-      ],
-      "correct": 3
-    },
-    {
-      "text": "¿En que año naci?",
-      "options": [
-        "2003",
-        "2004",
-        "2005",
-        "2006"
-      ],
-      "correct": 2
-    }
+    { "text": "¿Con qué golosinas te enamoré?", "options": ["Gomitas", "Chocolates", "Galletas", "Chupetas"], "correct": 0 },
+    { "text": "¿Cuál es mi comida favorita?", "options": ["Pizza", "Hamburguesa", "Salchipapa", "Suizo"], "correct": 2 },
+    { "text": "¿Qué día es nuestro aniversario?", "options": ["10 de junio", "20 de mayo", "10 de julio"], "correct": 0 },
+    { "text": "¿Cuál es mi selección favorita?", "options": ["Francia", "Portugal", "España", "Alemania"], "correct": 1 },
+    { "text": "¿Cuál es mi club favorito?", "options": ["Real Madrid", "Barcelona", "Bayern Múnich", "PSG"], "correct": 0 },
+    { "text": "¿En qué semestre de mi carrera te conocí?", "options": ["1 semestre", "2 semestre", "3 semestre", "4 semestre"], "correct": 2 },
+    { "text": "¿Qué país me encantaría conocer?", "options": ["Italia", "Francia", "Inglaterra", "Suiza"], "correct": 3 },
+    { "text": "¿Qué animal me gusta más?", "options": ["Perro", "Gato", "Caballo", "Pez"], "correct": 0 },
+    { "text": "¿Qué comida no me gusta?", "options": ["Pollo frito", "Cerdo", "Gallina", "Pescado"], "correct": 3 },
+    { "text": "¿En qué año nací?", "options": ["2003", "2004", "2005", "2006"], "correct": 2 }
   ],
   "timeline": [
-    {
-      "date": "10 JUN 2023",
-      "title": "Nos hicimos novios",
-      "desc": "Un día que cambió todo",
-      "photo": "assets/photos/ONE DAY.jpg"
-    },
-    {
-      "date": "02 AGO 2023",
-      "title": "Visita a tu colegio",
-      "desc": "Visita a tu colegio y conocí a tus compañeras",
-      "photo": "assets/photos/PRIMERA VISITA COLE.jpg"
-    },
-    {
-      "date": "10 JUN 2024",
-      "title": "Salida inovidable",
-      "desc": "Una salida que no se olvidara",
-      "photo": "assets/photos/PRIMERA SALIDA.jpg"
-    },
-    {
-      "date": "31 DIC 2023",
-      "title": "Primer 31 juntos",
-      "desc": "Un 31 de diciembre, donde fui a tu casa por primera vez.",
-      "photo": "assets/photos/PRIMER 31.jpg"
-    },
-    {
-      "date": "31 DIC 2024",
-      "title": "Segundo 31 juntos",
-      "desc": "Otra vez juntos en un 31 de diciembre.",
-      "photo": "assets/photos/SEGUNDO 31.jpg"
-    },
-    {
-      "date": "31 DIC 2025",
-      "title": "Tercer 31 juntos",
-      "desc": "Otra vez juntos en un 31 de diciembre.",
-      "photo": "assets/photos/TERCER 31.jpg"
-    },
-    {
-      "date": "29 SEP 2024",
-      "title": "Salida a playa ",
-      "desc": "Una salida a playa con tu familia.",
-      "photo": "assets/photos/PLAYA CON TU MAE.jpg"
-    },
-    {
-      "date": "23 AGO 2025",
-      "title": "Salida a playa",
-      "desc": "Una salida a playa con la familia de tu papá.",
-      "photo": "assets/photos/PLAYA CON TU PAE.jpg"
-    },
-    {
-      "date": "16 NOV 2025",
-      "title": "Matrimonio de mi hermana",
-      "desc": "Un día muy especial, donde compartiste con mi familia.",
-      "photo": "assets/photos/MATRIMONIO DE MI HERMANA.jpg"
-    },
-    {
-      "date": "24 DIC 2025",
-      "title": "Matrimonio de mi tio",
-      "desc": "Un día muy especial.",
-      "photo": "assets/photos/MATRIMONIO DE MI TIO.jpg"
-    },
-    {
-      "date": "04 JUL 2026",
-      "title": "Una salida mundialista",
-      "desc": "Una salida en pleno mundial",
-      "photo": "assets/photos/MUNDIAL.jpg"
-    },
-    {
-      "date": "24 JUL 2026",
-      "title": "Ultima salida",
-      "desc": "Ultima salida antes de irte.",
-      "photo": "assets/photos/ULTIMA SALIDA.jpg"
-    }
+    { "date": "10 JUN 2023", "title": "Nos hicimos novios", "desc": "Un día que cambió todo.", "photo": "assets/photos/ONE DAY.jpg" },
+    { "date": "02 AGO 2023", "title": "Visita a tu colegio", "desc": "Fui a verte y conocí a tus compañeras.", "photo": "assets/photos/PRIMERA VISITA COLE.jpg" },
+    { "date": "10 JUN 2024", "title": "Una salida inolvidable", "desc": "Un momento que se quedó guardado para siempre.", "photo": "assets/photos/PRIMERA SALIDA.jpg" },
+    { "date": "31 DIC 2023", "title": "Primer 31 juntos", "desc": "Nuestro primer fin de año juntos; también fui a tu casa por primera vez.", "photo": "assets/photos/PRIMER 31.jpg" },
+    { "date": "31 DIC 2024", "title": "Segundo 31 juntos", "desc": "Otra vez cerrando el año a tu lado.", "photo": "assets/photos/SEGUNDO 31.jpg" },
+    { "date": "31 DIC 2025", "title": "Tercer 31 juntos", "desc": "Y otra vez juntos, sumando recuerdos.", "photo": "assets/photos/TERCER 31.jpg" },
+    { "date": "29 SEP 2024", "title": "Playa con tu mami", "desc": "Una salida a la playa con tu familia.", "photo": "assets/photos/PLAYA CON TU MAE.jpg" },
+    { "date": "23 AGO 2025", "title": "Playa con tu papi", "desc": "Otra salida especial con la familia de tu papá.", "photo": "assets/photos/PLAYA CON TU PAE.jpg" },
+    { "date": "16 NOV 2025", "title": "Matrimonio de mi hermana", "desc": "Un día muy especial donde compartiste con mi familia.", "photo": "assets/photos/MATRIMONIO DE MI HERMANA.jpg" },
+    { "date": "24 DIC 2025", "title": "Matrimonio de mi tío", "desc": "Otro día bonito para recordar juntos.", "photo": "assets/photos/MATRIMONIO DE MI TIO.jpg" },
+    { "date": "04 JUL 2024", "title": "Salida mundialista", "desc": "Una salida en pleno mundial, disfrutando juntos.", "photo": "assets/photos/MUNDIAL.jpg" },
+    { "date": "24 JUL 2024", "title": "Última salida antes de irte", "desc": "Un momento agridulce, pero lleno de amor.", "photo": "assets/photos/ULTIMA SALIDA.jpg" }
   ],
   "coupons": [
-    {
-      "id": "cena",
-      "title": "Cena romántica",
-      "desc": "Yo cocino, tú eliges el menú",
-      "icon": "heart"
-    },
-    {
-      "id": "peliculas",
-      "title": "Día de películas",
-      "desc": "Maratón con palomitas y mantita",
-      "icon": "movie"
-    },
-    {
-      "id": "playlist",
-      "title": "Playlist dedicada",
-      "desc": "Canciones que me recuerdan a ti",
-      "icon": "music"
-    },
-    {
-      "id": "cita",
-      "title": "Cita sorpresa",
-      "desc": "Tú pones la fecha, yo la sorpresa",
-      "icon": "gift"
-    }
+    { "id": "cena", "title": "Cena romántica", "desc": "Yo cocino, tú eliges el menú", "icon": "food" },
+    { "id": "peliculas", "title": "Día de películas", "desc": "Maratón con palomitas y mantita", "icon": "movie" },
+    { "id": "playlist", "title": "Playlist dedicada", "desc": "Canciones que me recuerdan a ti", "icon": "music" },
+    { "id": "cita", "title": "Cita sorpresa", "desc": "Tú pones la fecha, yo la sorpresa", "icon": "gift" },
+    { "id": "abrazo", "title": "Abrazo infinito", "desc": "Canjeable cuando más lo necesites", "icon": "hug" },
+    { "id": "cafe", "title": "Cafecito juntos", "desc": "Una charla bonita con tu bebida favorita", "icon": "coffee" }
   ],
   "music": [
-    {
-      "file": "assets/music/Yellow.mp3",
-      "title": "Yellow",
-      "artist": "Coldplay",
-      "note": "Esta sonaba el día que te conocí y desde entonces siempre me hace pensar en ti.",
-      "cover": "assets/photos/foto1.jpg"
-    },
-    {
-      "file": "assets/music/memories.mp3",
-      "title": "Memories",
-      "artist": "Maroon 5",
-      "note": "Para que la bailemos en la cocina como siempre.",
-      "cover": "assets/photos/PRIMERA SALIDA.jpg"
-    },
-    {
-      "file": "assets/music/Photograph.mp3",
-      "title": "Photograph",
-      "artist": "Ed Sheeran",
-      "note": "Siempre me recuerda a ti.",
-      "cover": "assets/photos/BESO.jpg"
-    },
-    {
-      "file": "assets/music/7 Years.mp3",
-      "title": "7 years",
-      "artist": "Lucas Graham",
-      "note": "Una espectacular canción, me encanta bastante, igual que usted.",
-      "cover": "assets/photos/PRIMER 31.jpg"
-    },
-    {
-      "file": "assets/music/Hear Me Now.mp3",
-      "title": "Hear Me Now",
-      "artist": "Alok, Bruno Martini, Zeeba",
-      "note": "Esta canción me calma, y se siente una paz interior.",
-      "cover": "assets/photos/CENA JUNTOS.jpg"
-    },
-    {
-      "file": "assets/music/As It Was.mp3",
-      "title": "As It Was",
-      "artist": "Harry Styles",
-      "note": "Es unas mis canciones favoritas, muy alegre, igual que usted.",
-      "cover": "assets/photos/MUNDIAL.jpg"
-    },
-    {
-      "file": "assets/music/WILDFLOWER.mp3",
-      "title": "Wildflowers",
-      "artist": "Billi Eilish",
-      "note": "Relajante, hace reflexionar mucho.",
-      "cover": "assets/photos/CINE.jpg"
-    },
-    {
-      "file": "assets/music/Paradise.mp3",
-      "title": "Paradise",
-      "artist": "Coldplay",
-      "note": "Unas de mis oreferidas, me levanta el ánimo.",
-      "cover": "assets/photos/CITA CON TU HERMANA.jpg"
-    }
+    { "file": "assets/music/Yellow.mp3", "title": "Yellow", "artist": "Coldplay", "note": "Esta canción siempre me hace pensar en ti y en lo bonito que se siente quererte.", "cover": "assets/photos/foto1.jpg" },
+    { "file": "assets/music/memories.mp3", "title": "Memories", "artist": "Maroon 5", "note": "Para recordar momentos que quiero guardar contigo para siempre.", "cover": "assets/photos/PRIMERA SALIDA.jpg" },
+    { "file": "assets/music/Photograph.mp3", "title": "Photograph", "artist": "Ed Sheeran", "note": "Porque cada recuerdo contigo vale oro.", "cover": "assets/photos/BESO.jpg" },
+    { "file": "assets/music/7 Years.mp3", "title": "7 Years", "artist": "Lukas Graham", "note": "Una canción que me encanta, igual que tú.", "cover": "assets/photos/PRIMER 31.jpg" },
+    { "file": "assets/music/Hear Me Now.mp3", "title": "Hear Me Now", "artist": "Alok, Bruno Martini, Zeeba", "note": "Me da calma y me hace sentir en paz.", "cover": "assets/photos/CENA JUNTOS.jpg" },
+    { "file": "assets/music/As It Was.mp3", "title": "As It Was", "artist": "Harry Styles", "note": "Alegre y especial, como tú.", "cover": "assets/photos/MUNDIAL.jpg" },
+    { "file": "assets/music/WILDFLOWER.mp3", "title": "Wildflower", "artist": "Billie Eilish", "note": "Suave, bonita y para escuchar con el corazón.", "cover": "assets/photos/CINE.jpg" },
+    { "file": "assets/music/Paradise.mp3", "title": "Paradise", "artist": "Coldplay", "note": "De mis favoritas; siempre me levanta el ánimo.", "cover": "assets/photos/CITA CON TU HERMANA.jpg" }
   ]
 }

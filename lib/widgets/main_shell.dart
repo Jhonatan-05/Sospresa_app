@@ -12,7 +12,7 @@ class MainShell extends StatelessWidget {
   final Widget child;
   final String location;
 
-  static const _tabs = ['/home', '/gallery', '/letter', '/quiz', '/more'];
+  static const _tabs = ['/home', '/memories', '/letter', '/surprises'];
 
   @override
   Widget build(BuildContext context) {
@@ -29,24 +29,20 @@ class MainShell extends StatelessWidget {
         destinations: const [
           NavigationDestination(
               icon: Icon(Icons.home_outlined),
-              selectedIcon: Icon(Icons.home),
+              selectedIcon: Icon(Icons.home_rounded),
               label: 'Inicio'),
           NavigationDestination(
-              icon: Icon(Icons.image_outlined),
-              selectedIcon: Icon(Icons.image),
-              label: 'Fotos'),
+              icon: Icon(Icons.photo_library_outlined),
+              selectedIcon: Icon(Icons.photo_library_rounded),
+              label: 'Recuerdos'),
           NavigationDestination(
-              icon: Icon(Icons.mail_outline),
-              selectedIcon: Icon(Icons.mail),
+              icon: Icon(Icons.favorite_border_rounded),
+              selectedIcon: Icon(Icons.favorite_rounded),
               label: 'Carta'),
           NavigationDestination(
-              icon: Icon(Icons.help_outline),
-              selectedIcon: Icon(Icons.help),
-              label: 'Preguntas'),
-          NavigationDestination(
-              icon: Icon(Icons.card_giftcard_outlined),
-              selectedIcon: Icon(Icons.card_giftcard),
-              label: 'Más'),
+              icon: Icon(Icons.auto_awesome_outlined),
+              selectedIcon: Icon(Icons.auto_awesome),
+              label: 'Sorpresas'),
         ],
       ),
     );
@@ -66,30 +62,61 @@ class _MiniPlayer extends StatelessWidget {
         if (i == null || i >= store.music.length) return const SizedBox.shrink();
         final t = store.music[i];
         return Padding(
-          padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
-          child: InkWell(
-            borderRadius: BorderRadius.circular(18),
-            onTap: () => context.push('/music'),
-            child: Container(
-              padding: const EdgeInsets.fromLTRB(14, 6, 6, 6),
-              decoration: cardDeco(18),
-              child: Row(children: [
-                const Icon(Icons.music_note, color: AppColors.rose, size: 20),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Text(t.title,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppText.body(13, w: FontWeight.w600)),
+          padding: const EdgeInsets.fromLTRB(16, 2, 16, 8),
+          child: Material(
+            color: Colors.transparent,
+            child: InkWell(
+              borderRadius: BorderRadius.circular(20),
+              onTap: () => context.push('/music'),
+              child: Ink(
+                padding: const EdgeInsets.fromLTRB(8, 6, 6, 6),
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(
+                    colors: [Color(0xFF7A2442), Color(0xFFB54A6A)],
+                  ),
+                  borderRadius: BorderRadius.circular(20),
+                  boxShadow: heroShadow,
                 ),
-                IconButton(
+                child: Row(children: [
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(14),
+                    child: SizedBox(
+                      width: 40,
+                      height: 40,
+                      child: PhotoBox(
+                        path: t.cover,
+                        radius: BorderRadius.circular(14),
+                        colors: photoPalette(i),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(t.title,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppText.body(13, color: Colors.white, w: FontWeight.w600)),
+                        Text(t.artist,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: AppText.body(11, color: Colors.white70)),
+                      ],
+                    ),
+                  ),
+                  IconButton(
                     onPressed: music.toggle,
-                    icon: Icon(music.playing ? Icons.pause : Icons.play_arrow,
-                        color: AppColors.rose)),
-                IconButton(
+                    icon: Icon(music.playing ? Icons.pause_rounded : Icons.play_arrow_rounded,
+                        color: Colors.white),
+                  ),
+                  IconButton(
                     onPressed: music.next,
-                    icon: const Icon(Icons.skip_next, color: AppColors.deep)),
-              ]),
+                    icon: const Icon(Icons.skip_next_rounded, color: Colors.white),
+                  ),
+                ]),
+              ),
             ),
           ),
         );
