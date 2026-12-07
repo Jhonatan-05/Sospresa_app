@@ -1,0 +1,32 @@
+name: sorpresa_app
+description: Una sorpresa hecha con amor.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  go_router: ^14.2.0
+  just_audio: ^0.9.40
+  share_plus: ^10.0.0
+  web: ^1.0.0
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content.json
+    - assets/photos/
+    - assets/music/
+    - assets/google_fonts/
